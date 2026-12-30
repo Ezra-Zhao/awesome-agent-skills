@@ -1947,7 +1947,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[abhijeeth12/igotchu](https://github.com/abhijeeth12/igotchu)** - Evidence-gated security, SEO, and production-readiness audit skill
 - **[LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** - Spec-driven agent workflows with independent adversarial code review
 - **[pnetcloud/plex](https://github.com/pnetcloud/plex-ai)** - Coordinate coding agents across Codex, Claude Code and Antigravity
-
+- **[Ezra-Zhao/agent-skills-zh](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/transcript-verify)** - Verify transcripts against sources, catching silent text drift
 </details>
 
 <details>
